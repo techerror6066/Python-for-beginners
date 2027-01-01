@@ -1,4 +1,4 @@
-# To find reverse of given number.
+# To check palindrome or not of given number.
 num=int(input("Enter number:"))
 temp=num
 rev=0
