@@ -13,4 +13,4 @@ for i in range(1,5):
     print("")
 # string repitation method
 for i in range(1,5):
-    print("  "*(4-i)+"*"*i)
+    print(" "*(4-i)+"*"*i)
